@@ -1,20 +1,20 @@
 {
-  "name": "r2pipe",
-  "package": "r2pipe",
-  "version": "1.0.0",
-  "title": "مكتبة r2pipe — مكتبة r2pipe للغة APL للغة APL",
-  "description": "مكتبة r2pipe للغة APL. كلمات عربية للغة APL تلف حزمة r2pipe.",
-  "entry": "r2pipe_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "r2pipe"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "r2pipe"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-r2pipe"
+ "name": "r2pipe",
+ "package": "r2pipe",
+ "version": "1.0.0",
+ "title": "مكتبة r2pipe للغة APL",
+ "description": "مكتبة r2pipe للغة APL. كلمات عربية للغة APL تلف حزمة r2pipe.",
+ "entry": "r2pipe_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "r2pipe"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "r2pipe"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-r2pipe"
 }
