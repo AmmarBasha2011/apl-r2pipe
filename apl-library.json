@@ -3,7 +3,7 @@
  "package": "r2pipe",
  "version": "1.0.0",
  "title": "مكتبة r2pipe للغة APL",
- "description": "مكتبة r2pipe للغة APL. كلمات عربية للغة APL تلف حزمة r2pipe.",
+ "description": "التحكم في radare2 برمجيًا بأسماء عربية: الأوامر والتحليل.",
  "entry": "r2pipe_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
