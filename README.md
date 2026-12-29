@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة r2pipe للغة APL
 
 مكتبة r2pipe للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `r2pipe`.
